@@ -6,41 +6,41 @@ Fine-tuning [Helsinki-NLP/opus-mt-tr-en](https://huggingface.co/Helsinki-NLP/opu
 
 ## Results
 
-![Training Curves](assets/training_curves.png)
+![Training Curves](assets/model1.png)
 
-![BLEU Comparison](assets/bleu_comparison.png)
+![BLEU Comparison](assets/model2.png)
 
 ## Dataset
 
-| Split | Sentences |
-|-------|----------:|
-| Train | 418,380 |
-| Validation | 52,297 |
-| Test | 52,298 |
+| Split           |         Sentences |
+| --------------- | ----------------: |
+| Train           |           418,380 |
+| Validation      |            52,297 |
+| Test            |            52,298 |
 | **Total** | **522,975** |
 
 Source: [ManyThings.org](https://www.manythings.org/anki/) — Tatoeba Turkish–English pairs, CC-BY licensed.
 
 ## Model
 
-| Property | Value |
-|----------|-------|
-| Base model | `Helsinki-NLP/opus-mt-tr-en` |
-| Architecture | MarianMT (Transformer encoder-decoder) |
-| Parameters | 76.6M |
-| Tokenizer | SentencePiece BPE (62,389 vocab) |
-| Training device | Google Colab T4 GPU |
-| Training time | ~60–90 min |
+| Property        | Value                                  |
+| --------------- | -------------------------------------- |
+| Base model      | `Helsinki-NLP/opus-mt-tr-en`         |
+| Architecture    | MarianMT (Transformer encoder-decoder) |
+| Parameters      | 76.6M                                  |
+| Tokenizer       | SentencePiece BPE (62,389 vocab)       |
+| Training device | Google Colab T4 GPU                    |
+| Training time   | ~60–90 min                            |
 
 **Key hyperparameters:** `lr=5e-5`, `epochs=3`, `effective batch=128`, `fp16=True`, `max_length=128`
 
 ## Benchmark
 
-| Metric | Baseline | Fine-tuned | Δ |
-|--------|:--------:|:----------:|:---:|
-| BLEU | ~36 | ~43 | +7 |
-| 1-gram precision | ~65% | ~72% | +7% |
-| 2-gram precision | ~42% | ~50% | +8% |
+| Metric           | Baseline | Fine-tuned | Δ |
+| ---------------- | :------: | :--------: | :-: |
+| BLEU             |   ~36   |    ~43    | +7 |
+| 1-gram precision |   ~65%   |    ~72%    | +7% |
+| 2-gram precision |   ~42%   |    ~50%    | +8% |
 
 ## Quickstart (Google Colab)
 
@@ -127,7 +127,7 @@ turkish-english-nmt/
 └── .gitignore
 ```
 
-> **Note:** `data.txt` and the CSV splits are not tracked (see `.gitignore`).  
+> **Note:** `data.txt` and the CSV splits are not tracked (see `.gitignore`).
 > Download the dataset from [ManyThings.org](https://www.manythings.org/anki/) (`tur-eng.zip`), rename it to `data.txt`, then run `01_data_cleaning.py`.
 
 ## References
