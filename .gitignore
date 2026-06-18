@@ -1,0 +1,42 @@
+# Python ortamı
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Model checkpoint'leri (büyük dosyalar)
+checkpoints/
+marian-tr-en-best/
+logs/
+
+# Veri dosyaları (büyük dosyalar)
+data.txt
+train.csv
+val.csv
+test.csv
+full_eval_results.csv
+
+# Üretilen JSON/çıktılar (reproductible, commit etmeye gerek yok)
+training_summary.json
+training_history.json
+baseline_translations.json
+test_results.json
+sample_translations.csv
+
+# Rapor görselleri (git'e büyük binary ekleme)
+figures/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp

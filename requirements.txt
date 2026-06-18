@@ -1,0 +1,20 @@
+# Türkçe→İngilizce Çeviri Modeli - Gereksinimler
+# Python 3.13 gerektirir (3.14 PyTorch ile uyumlu değil)
+# Kurulum: pip install -r requirements.txt
+#
+# NOT: PyTorch'un Apple Silicon (MPS) sürümü için conda önerilir:
+#   conda install pytorch -c pytorch
+
+torch>=2.10.0
+transformers>=5.12.0
+sentencepiece>=0.2.0
+tokenizers>=0.22.0
+sacrebleu>=2.6.0
+sacremoses>=0.1.1
+pandas>=3.0.0
+scikit-learn>=1.9.0
+matplotlib>=3.11.0
+numpy>=2.4.0
+tqdm>=4.0.0
+huggingface-hub>=1.19.0
+accelerate>=1.1.0
